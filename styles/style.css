@@ -121,13 +121,12 @@ main {
 }
 
 .aligned-text_center {
-  line-height: 1.35;
+  line-height: 1.15;
   text-align: center;
-  padding-left: 30px;
 }
 
 .aligned-text_right {
-  line-height: 1.35;
+  line-height: 1.15;
   text-align: right;
 }
 
@@ -141,7 +140,7 @@ main {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 106px 0 0;
+  padding: 106px 0 0 28px;
 }
 
 .cover__description-text {
@@ -190,7 +189,7 @@ main {
 }
 
 .lost__card-list-item {
-  min-height: 596px;
+  min-height: 563px;
 }
 
 .card-link {
@@ -295,6 +294,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 688px;
 }
 
 .about__text p {
