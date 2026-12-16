@@ -123,6 +123,7 @@ main {
 .aligned-text_center {
   line-height: 1.15;
   text-align: center;
+  padding-left: 30px;
 }
 
 .aligned-text_right {
@@ -140,7 +141,7 @@ main {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 106px 0 0 28px;
+  padding: 106px 0 0;
 }
 
 .cover__description-text {
@@ -189,7 +190,7 @@ main {
 }
 
 .lost__card-list-item {
-  min-height: 563px;
+  min-height: 596px;
 }
 
 .card-link {
