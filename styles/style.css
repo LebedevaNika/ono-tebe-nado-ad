@@ -1,19 +1,20 @@
 main {
   display: flex;
   flex-direction: column;
-  gap: 183px;
+  gap: 120px;
 }
 
 .content-section {
   width: 100%;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
 .header {
   display: grid;
-  grid-template-columns: 1.51fr 2fr 1.5fr;
+  grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 51px 89px;
+  padding: 92px 50px 96px;
 }
 
 .header__links-list {
@@ -32,6 +33,7 @@ main {
 .header__link {
   font-size: 18px;
   white-space: nowrap;
+  text-underline-position: under;
 }
 
 .text-link:hover {
@@ -47,19 +49,24 @@ main {
   display: block;
   justify-self: center;
   align-self: center;
-  width: 140px;
+  width: 148px;
+  height: 105px;
 }
 
 .header__logo-image {
   width: 100%;
+  height: 100%;
 }
 
 .address {
+  max-width: 240px;
   font-style: inherit;
 }
 
 .header__address {
   justify-self: end;
+  width: 100%;
+  max-width: 240px;
   font-style: inherit;
 }
 
@@ -77,9 +84,10 @@ main {
 
 .cover {
   position: relative;
-  padding: 165px 50px 50px 50px;
+  padding: 165px 50px 50px;
   background-image: url(../images/cover.jpg);
   background-repeat: no-repeat;
+  background-position: center;
   background-size: cover;
 }
 
@@ -90,7 +98,7 @@ main {
   z-index: 0;
   width: 100%;
   height: 100%;
-  opacity: 0.6000000238418579;
+  opacity: 0.6;
   background-color: #000000;
 }
 
@@ -113,20 +121,15 @@ main {
 }
 
 .aligned-text_center {
-  line-height: 1;
+  line-height: 1.35;
   text-align: center;
+  padding-left: 30px;
 }
 
 .aligned-text_right {
-  line-height: 1;
+  line-height: 1.35;
   text-align: right;
 }
-
-.letter-spacing-extended {
-  letter-spacing: 60px;
-}
-
-/* Убирает ненужный отступ в конце слова, создаваемый свойством letter-spacing всего элемента */
 
 .remove-spacing {
   letter-spacing: normal;
@@ -136,10 +139,9 @@ main {
   position: relative;
   z-index: 1;
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  gap: 78px;
-  padding: 136px 0 0;
+  padding: 106px 0 0;
 }
 
 .cover__description-text {
@@ -152,7 +154,7 @@ main {
 
 .bet-button {
   border: 1px #FFF solid;
-  padding: 14px 32px;
+  padding: 12px 32px 11px 31px;
   color: #FFF;
   font-family: 'Raleway', sans-serif;
   font-weight: normal;
@@ -169,11 +171,11 @@ main {
 }
 
 .lots {
-  padding: 0 50px;
+  padding: 0 24px;
 }
 
 .lots__heading {
-  padding: 0 0 30px 40px;
+  padding: 0 0 27px 40px;
   font-weight: bold;
   font-size: 40px;
   line-height: 1;
@@ -182,18 +184,19 @@ main {
 
 .lots__card-list {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   column-gap: 25px;
   list-style: none;
 }
 
 .lost__card-list-item {
-  height: 100%;
+  min-height: 596px;
 }
 
 .card-link {
   display: block;
   height: 100%;
+  text-decoration: none;
 }
 
 .card {
@@ -204,25 +207,22 @@ main {
   gap: 30px;
   width: auto;
   height: 100%;
-  padding: 50px 40px;
+  padding: 48px 40px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
 .card_type_film {
   background-image: url(../images/card-lot-01.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
 }
 
 .card_type_book {
   background-image: url(../images/card-lot-02.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
 }
 
 .card_type_picture {
   background-image: url(../images/card-lot-03.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
 }
 
 .card__title {
@@ -255,9 +255,9 @@ main {
 
 .about {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  column-gap: 24px;
-  padding: 0 50px;
+  grid-template-columns: 334px 1fr;
+  column-gap: 25px;
+  padding: 0 24px;
 }
 
 .about__column {
@@ -265,7 +265,7 @@ main {
 }
 
 .about__column_text {
-  grid-column: 2/4;
+  justify-self: start;
 }
 
 .about__logo {
@@ -274,6 +274,7 @@ main {
   align-items: center;
   width: 240px;
   height: 240px;
+  margin-top: 35px;
   border-radius: 50%;
   background-color: #000000;
 }
@@ -283,7 +284,7 @@ main {
 }
 
 .about__title {
-  padding: 100px 0 104px;
+  padding: 136px 0 100px;
   font-weight: bold;
   font-size: 40px;
   line-height: 1;
@@ -293,18 +294,18 @@ main {
 .about__text {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 24px;
 }
 
 .about__text p {
   font-size: 20px;
-  line-height: normal;
+  line-height: 1.2;
 }
 
 .footer {
   display: flex;
   justify-content: space-between;
-  padding: 180px 50px 80px;
+  padding: 180px 50px 88px;
 }
 
 .footer__social-icon {
